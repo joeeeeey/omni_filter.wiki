@@ -1,4 +1,4 @@
-## Editing Alfred xml format
+## Alfred xml format
 
 ```ruby
 cat<<EOB
