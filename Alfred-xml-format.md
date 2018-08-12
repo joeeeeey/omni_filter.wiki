@@ -1,4 +1,3 @@
-## Alfred xml format
 ```ruby
 cat<<EOB
 <?xml version="1.0"?>
